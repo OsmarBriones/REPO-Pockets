@@ -12,7 +12,7 @@ for .NET Framework 4.8.
   to the Steam plugins folder and to the r2modman `Debug` profile. Close the game first:
   a running game locks the DLL and the copy fails (known pitfall P-004). Debug and Release
   both deploy, so the last build wins.
-- Tests: `dotnet test Pockets.Tests/Pockets.Tests.csproj` (Tier 1 logic and Tier 2 game contract).
+- Tests: `dotnet test Pockets.Tests/Pockets.Tests.csproj` (Tier 1 logic, Tier 2 game contract, and the configuration types rule that runs `external/RepoKit/scripts/check-config-types.ps1`).
 - Developer-only tool, off by default: `Debug.EnableIconBake` (F10 renders every valuable to `BepInEx/PocketIcons`).
 - Configuration and paths:
   - Game paths and target framework are configured in `Directory.Build.props`.

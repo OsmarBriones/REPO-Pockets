@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [1.0.1] - 2026-11-07
 
 ### Fixed
 - A valuable destroyed while pocketed (for example worn out by another mod) now frees its slot properly: the slot stops showing its picture and value, and other mods are told it left.

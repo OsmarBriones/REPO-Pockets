@@ -10,7 +10,7 @@ namespace Pockets
 	{
 		public const string PluginGuid = "com.osmar.Pockets";
 		public const string PluginName = "Pockets";
-		public const string PluginVersion = "1.0.0";
+		public const string PluginVersion = "1.0.1";
 
 		internal Harmony? Harmony { get; set; }
 		internal static new BepInEx.Logging.ManualLogSource Logger { get; private set; } = null!;
